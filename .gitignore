@@ -1,0 +1,12 @@
+# секрети — НІКОЛИ не пушити
+.env
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# кеші інструментів
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
